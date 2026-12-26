@@ -2,7 +2,7 @@
 
 商家可以按商品规格核对发卡数量。表格用期初、入库、已交付和其他出库计算账面结余，再与实盘数量比较。只记录件数和规格编号，不需要卡密、订单原文或买家信息。
 
-**[下载 Excel 表格](https://github.com/mbotj/krg-bot-card-inventory/raw/refs/heads/main/inventory.xlsx)**　[查看发卡机器人功能与套餐](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=inventory)　[打开操作指南](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=inventory#guide)
+**[下载 Excel 表格](https://github.com/mbotj/krg-bot-card-inventory/raw/refs/heads/main/inventory.xlsx)**　[查看发卡机器人功能与套餐](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=inventory)　[打开操作指南](https://krgbot.com/bots/card_shop/guide)
 
 ## 先统一盘点口径
 
@@ -28,6 +28,10 @@
 先核对截止时点，再查补货记录、作废记录和订单的实际交付数量。区分支付成功、交付完成和等待确认，避免把同一笔重试算两次。查明原因前不要仅凭差额重复发货或直接调整库存。
 
 表内可填写 100 个规格。此表只用于离线核对，不可作为卡密导入文件。
+
+## 结合 KRG BOT 操作指南复核
+
+[核对商品设置](https://krgbot.com/bots/card_shop/guide#shop-setup)　·　[复查下单流程](https://krgbot.com/bots/card_shop/guide#shop-checkout)
 
 ## 相关入口
 
