@@ -29,6 +29,19 @@
 
 表内可填写 100 个规格。此表只用于离线核对，不可作为卡密导入文件。
 
+## 发卡库存差异核对示例
+
+同一时刻，甲规格账面 8 件、实盘 7 件，乙规格账面 2 件、实盘 3 件。合计都是 10 件，按规格核对才能看出差异。
+
+| 规格 | 账面 | 实盘 | 实盘减账面 |
+| --- | ---: | ---: | ---: |
+| 甲 | 8 | 7 | −1 |
+| 乙 | 2 | 3 | +1 |
+
+先检查是否把入库批次归错规格，再核对占用和交付记录。不要直接抵销差异或重复发卡。核对表不填真实卡密。
+
+[打开 KRG BOT 发卡机器人上线自查](https://krgbot.com/bots/card_shop/guide#self-check)
+
 ## 结合 KRG BOT 操作指南复核
 
 [核对商品设置](https://krgbot.com/bots/card_shop/guide#shop-setup)　·　[复查下单流程](https://krgbot.com/bots/card_shop/guide#shop-checkout)
